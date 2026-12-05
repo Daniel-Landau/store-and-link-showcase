@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="en" data-view="merchant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Store And Link: point-of-sale system</title>
+  <meta name="description" content="Store And Link: fast checkout, reliable stock and controlled till closing for modern retail. Merchant and technical overview.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="https://daniel-landau.github.io/store-and-link-showcase/en/">
+  <link rel="alternate" hreflang="en" href="https://daniel-landau.github.io/store-and-link-showcase/en/">
+  <link rel="alternate" hreflang="fr" href="https://daniel-landau.github.io/store-and-link-showcase/">
+  <link rel="alternate" hreflang="x-default" href="https://daniel-landau.github.io/store-and-link-showcase/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Store And Link">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="Store And Link: point-of-sale system">
+  <meta property="og:description" content="Fast checkout, reliable stock and controlled till closing for modern retail.">
+  <meta property="og:url" content="https://daniel-landau.github.io/store-and-link-showcase/en/">
+  <meta property="og:image" content="https://daniel-landau.github.io/store-and-link-showcase/assets/img/og-image.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="640">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Store And Link: point-of-sale system">
+  <meta name="twitter:description" content="Fast checkout, reliable stock and controlled till closing for modern retail.">
+  <meta name="twitter:image" content="https://daniel-landau.github.io/store-and-link-showcase/assets/img/og-image.png">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script src="../assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- 1. Fixed navigation bar -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#top" aria-label="Store And Link, back to top">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span>Store And Link</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span class="sr-only">Menu</span>
+        <span aria-hidden="true">&#9776;</span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#fonctionnalites">Features</a></li>
+        <li><a href="#demonstration">Demo</a></li>
+        <li><a href="#architecture">Architecture</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li class="nav-only-mobile"><a href="#contact">Request a demo</a></li>
+        <li><a href="../" hreflang="fr" lang="fr">Français</a></li>
+      </ul>
+      <a class="btn btn-primary btn-small" href="#contact">Request a demo</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- 2. Hero -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Till · Stock · Loyalty</p>
+          <h1 id="hero-title">Fast at the till. Reliable stock. Built for modern retail.</h1>
+          <p class="lead">Store And Link records your sales in seconds, keeps your stock up to date between the shop and the online store, and simplifies every till closing.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#contact">Plan a demonstration</a>
+            <a class="btn btn-ghost" href="#architecture">Explore the technical architecture</a>
+          </div>
+        </div>
+        <figure class="hero-visual" aria-label="Placeholder for the main Store And Link screenshot">
+          <div class="mockup mockup-hero" aria-hidden="true">
+            <div class="mockup-bar"><span></span><span></span><span></span></div>
+            <div class="mockup-body">
+              <div class="mockup-list">
+                <div class="mockup-row"></div><div class="mockup-row"></div><div class="mockup-row"></div>
+              </div>
+              <div class="mockup-total"><span>Total</span><strong>--,-- €</strong></div>
+            </div>
+          </div>
+          <button type="button" class="hero-zoom" data-zoom="../assets/img/hero-capture.jpg" data-caption="Sales screen: search, cart and payment." aria-label="Enlarge the sales screen screenshot">
+            <img class="hero-img" src="../assets/img/hero-capture.jpg" alt="" width="1440" height="628" fetchpriority="high" onerror="this.parentElement.remove()">
+          </button>
+          <figcaption class="sr-only">Area reserved for the sales screen screenshot.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Shared view selector -->
+    <section class="view-switch-section" aria-labelledby="view-title">
+      <div class="container view-switch-wrap">
+        <h2 class="sr-only" id="view-title">Choose your point of view</h2>
+        <div class="segmented" role="group" aria-label="Point of view">
+          <button type="button" class="segmented-btn" data-view-target="merchant" aria-pressed="true">Merchant view<span class="segmented-sub">Benefits &amp; uses</span></button>
+          <button type="button" class="segmented-btn" data-view-target="tech" aria-pressed="false">Technical view<span class="segmented-sub">Architecture &amp; engineering</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Business benefits -->
+    <section class="section" id="fonctionnalites" aria-labelledby="benefits-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">For merchants</p>
+          <h2 id="benefits-title">A tool that saves you time, without stock errors</h2>
+          <p>Each module solves an everyday problem at the till or at the end of the day.</p>
+        </div>
+        <div class="benefit-grid">
+          <article class="benefit card-merchant">
+            <span class="benefit-index" aria-hidden="true">01</span>
+            <h3>Smooth checkout</h3>
+            <p>Scan, add, pay. Search answers instantly, even with a large catalogue.</p>
+            <p class="benefit-tech tech-only">The most recently added items are preloaded for instant search at the till.</p>
+          </article>
+          <article class="benefit card-merchant">
+            <span class="benefit-index" aria-hidden="true">02</span>
+            <h3>No stock errors</h3>
+            <p>Every sale, return and movement updates the quantities. Threshold alerts warn you before you run out.</p>
+            <p class="benefit-tech tech-only">Transactional updates with locking to prevent concurrent writes.</p>
+          </article>
+          <article class="benefit card-merchant">
+            <span class="benefit-index" aria-hidden="true">03</span>
+            <h3>Shop and online store in sync</h3>
+            <p>Stock follows sales in the shop and stays consistent with your website.</p>
+            <p class="benefit-tech tech-only">Synchronisation via API with the online store.</p>
+          </article>
+          <article class="benefit card-merchant">
+            <span class="benefit-index" aria-hidden="true">04</span>
+            <h3>Calm till closing</h3>
+            <p>Float, movements, daily Z report and accounting exports in a few clicks.</p>
+            <p class="benefit-tech tech-only">A traced operations log, for reconciliation with no grey area.</p>
+          </article>
+          <article class="benefit card-merchant">
+            <span class="benefit-index" aria-hidden="true">05</span>
+            <h3>Built-in loyalty</h3>
+            <p>Customer cards, automatic points and rewards. Recognise your customers when they scan their card.</p>
+            <p class="benefit-tech tech-only">An append-only points ledger, with rules you configure without changing the code.</p>
+          </article>
+          <article class="benefit card-merchant">
+            <span class="benefit-index" aria-hidden="true">06</span>
+            <h3>Everyday services</h3>
+            <p>Gift cards, bookings, alterations and off-catalogue items, all managed from the same till.</p>
+            <p class="benefit-tech tech-only">Modules isolated per shop, shareable when needed.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Interactive gallery -->
+    <section class="section section-alt" id="demonstration" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Demonstration</p>
+          <h2 id="gallery-title">The key screens of Store And Link</h2>
+          <p>Click a thumbnail to enlarge it. Screenshots from a demo instance, with fictitious data.</p>
+        </div>
+        <ul class="gallery" role="list">
+          <li>
+            <button type="button" class="shot" data-zoom="../assets/img/01-ecran-caisse.png" data-caption="Search, cart and payment at the till.">
+              <span class="shot-title">Sales screen</span>
+              <span class="shot-desc">Search, cart and payment at the till.</span>
+              <span class="mockup mockup-shot" aria-hidden="true"><span class="mockup-bar"><span></span><span></span><span></span></span><span class="mockup-lines"><i></i><i></i><i></i><i></i></span><img src="../assets/img/01-ecran-caisse.png" alt="" width="1440" height="900" loading="lazy" onerror="this.remove()"></span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="shot" data-zoom="../assets/img/02-catalogue-stocks.png" data-caption="Product list with quantities and amounts, per shop.">
+              <span class="shot-title">Catalogue &amp; stock</span>
+              <span class="shot-desc">Product list with quantities and amounts, per shop.</span>
+              <span class="mockup mockup-shot" aria-hidden="true"><span class="mockup-bar"><span></span><span></span><span></span></span><span class="mockup-lines"><i></i><i></i><i></i><i></i></span><img src="../assets/img/02-catalogue-stocks.png" alt="" width="1440" height="900" loading="lazy" onerror="this.remove()"></span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="shot" data-zoom="../assets/img/03-synchro-web.png" data-caption="Webservice settings that link the till to the online store.">
+              <span class="shot-title">Web synchronisation</span>
+              <span class="shot-desc">Webservice settings that link the till to the online store.</span>
+              <span class="mockup mockup-shot" aria-hidden="true"><span class="mockup-bar"><span></span><span></span><span></span></span><span class="mockup-lines"><i></i><i></i><i></i><i></i></span><img src="../assets/img/03-synchro-web.png" alt="" width="1440" height="900" loading="lazy" onerror="this.remove()"></span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="shot" data-zoom="../assets/img/04-cloture-rapports.png" data-caption="End-of-day Z report: turnover and breakdown by payment method.">
+              <span class="shot-title">Closing &amp; reports</span>
+              <span class="shot-desc">End-of-day Z report: turnover and breakdown by payment method.</span>
+              <span class="mockup mockup-shot" aria-hidden="true"><span class="mockup-bar"><span></span><span></span><span></span></span><span class="mockup-lines"><i></i><i></i><i></i><i></i></span><img src="../assets/img/04-cloture-rapports.png" alt="" width="1440" height="900" loading="lazy" onerror="this.remove()"></span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="shot" data-zoom="../assets/img/05-impression-tickets-etiquettes.png" data-caption="Till receipt generated when the sale is validated.">
+              <span class="shot-title">Receipts &amp; labels</span>
+              <span class="shot-desc">Till receipt generated when the sale is validated.</span>
+              <span class="mockup mockup-shot" aria-hidden="true"><span class="mockup-bar"><span></span><span></span><span></span></span><span class="mockup-lines"><i></i><i></i><i></i><i></i></span><img src="../assets/img/05-impression-tickets-etiquettes.png" alt="" width="1440" height="900" loading="lazy" onerror="this.remove()"></span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="shot" data-zoom="../assets/img/06-fidelite.png" data-caption="Loyalty programme settings: activation per shop and points rules.">
+              <span class="shot-title">Loyalty settings</span>
+              <span class="shot-desc">Loyalty programme settings: activation per shop and points rules.</span>
+              <span class="mockup mockup-shot" aria-hidden="true"><span class="mockup-bar"><span></span><span></span><span></span></span><span class="mockup-lines"><i></i><i></i><i></i><i></i></span><img src="../assets/img/06-fidelite.png" alt="" width="1440" height="900" loading="lazy" onerror="this.remove()"></span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 5. Architecture & engineering -->
+    <section class="section tech-block" id="architecture" aria-labelledby="arch-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">For recruiters and technical profiles</p>
+          <h2 id="arch-title">Architecture &amp; engineering</h2>
+          <p>A critical system: every sale must be recorded correctly, from the till to the online store.</p>
+        </div>
+
+        <div class="badges" aria-label="Technical stack">
+          <span class="badge">PHP 8.1+</span>
+          <span class="badge">PDO / MySQL</span>
+          <span class="badge">Vanilla JavaScript</span>
+          <span class="badge">HTML5 / CSS3</span>
+          <span class="badge">WebCrypto</span>
+          <span class="badge">REST API</span>
+          <span class="badge">PrestaShop · WooCommerce · OpenCart</span>
+          <span class="badge">SQL transactions</span>
+          <span class="badge">Thermal printing</span>
+        </div>
+
+        <figure class="diagram-wrap">
+          <svg class="diagram" viewBox="0 0 760 360" role="img" aria-labelledby="diagram-title diagram-desc">
+            <title id="diagram-title">Store And Link architecture flow</title>
+            <desc id="diagram-desc">The till terminal exchanges data with the application server, which relies on a database. The server drives printing, synchronises the online store and communicates with the card terminal. The barcode scanner feeds the till terminal.</desc>
+            <defs>
+              <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M 0 0 L 10 5 L 0 10 z" class="arrow-head"/>
+              </marker>
+            </defs>
+            <!-- Shop -->
+            <rect x="20" y="20" width="200" height="320" rx="16" class="zone"/>
+            <text x="40" y="50" class="zone-label">Shop</text>
+            <rect x="40" y="75" width="160" height="60" rx="10" class="node node-device"/>
+            <text x="120" y="102" class="node-text" text-anchor="middle">Barcode scanner</text>
+            <rect x="40" y="165" width="160" height="60" rx="10" class="node node-core"/>
+            <text x="120" y="192" class="node-text on-dark" text-anchor="middle">Till terminal</text>
+            <text x="120" y="210" class="node-sub on-dark" text-anchor="middle">browser</text>
+            <rect x="40" y="255" width="160" height="60" rx="10" class="node node-device"/>
+            <text x="120" y="282" class="node-text" text-anchor="middle">Printer &amp; card reader</text>
+            <text x="120" y="300" class="node-sub" text-anchor="middle">receipts, labels, card terminal</text>
+
+            <!-- Server -->
+            <rect x="290" y="20" width="200" height="320" rx="16" class="zone"/>
+            <text x="310" y="50" class="zone-label">Application server</text>
+            <rect x="310" y="130" width="160" height="70" rx="10" class="node node-core"/>
+            <text x="390" y="158" class="node-text on-dark" text-anchor="middle">Business logic</text>
+            <text x="390" y="178" class="node-sub on-dark" text-anchor="middle">sales, stock, loyalty</text>
+            <rect x="310" y="240" width="160" height="60" rx="10" class="node node-data"/>
+            <text x="390" y="270" class="node-text" text-anchor="middle">Database</text>
+            <text x="390" y="288" class="node-sub" text-anchor="middle">transactions</text>
+
+            <!-- External -->
+            <rect x="540" y="20" width="200" height="320" rx="16" class="zone zone-ext"/>
+            <text x="560" y="50" class="zone-label">External services</text>
+            <rect x="560" y="130" width="160" height="70" rx="10" class="node node-ext"/>
+            <text x="640" y="158" class="node-text" text-anchor="middle">Online store</text>
+            <text x="640" y="178" class="node-sub" text-anchor="middle">stock synchronisation</text>
+            <rect x="560" y="240" width="160" height="60" rx="10" class="node node-ext"/>
+            <text x="640" y="270" class="node-text" text-anchor="middle">Card payment</text>
+            <text x="640" y="288" class="node-sub" text-anchor="middle">remote service</text>
+
+            <!-- Flows -->
+            <line x1="120" y1="135" x2="120" y2="165" class="link" marker-end="url(#arrow)"/>
+            <line x1="200" y1="195" x2="310" y2="165" class="link" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+            <line x1="390" y1="200" x2="390" y2="240" class="link" marker-end="url(#arrow)"/>
+            <line x1="120" y1="225" x2="120" y2="255" class="link" marker-end="url(#arrow)"/>
+            <line x1="470" y1="165" x2="560" y2="165" class="link" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+            <line x1="470" y1="270" x2="560" y2="270" class="link link-dashed" marker-end="url(#arrow)"/>
+          </svg>
+          <figcaption>Conceptual view of the flows. No table, route or internal address is shown.</figcaption>
+        </figure>
+
+        <div class="challenges">
+          <article class="challenge card-tech">
+            <h3>Transactional consistency of stock</h3>
+            <p>Each sale is a single transaction. The affected rows are locked so that two tills cannot sell the same last item.</p>
+          </article>
+          <article class="challenge card-tech">
+            <h3>Direct hardware communication</h3>
+            <p>Keyboard-emulating scanners, with barcode scans corrected for AZERTY keyboard layouts, 80 mm ticket printing and label printing from the browser.</p>
+          </article>
+          <article class="challenge card-tech">
+            <h3>Catalogue search performance</h3>
+            <p>The most recently created items are preloaded for an instant response. A search across the full catalogue takes over for everything else.</p>
+          </article>
+          <article class="challenge card-tech">
+            <h3>Operation traceability</h3>
+            <p>Logins, sales, cash movements and corrections are logged. The loyalty ledger is append-only: no line is ever modified.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Hybrid FAQ -->
+    <section class="section section-alt" id="faq" aria-labelledby="faq-title">
+      <div class="container faq-wrap">
+        <div class="section-head">
+          <p class="eyebrow">Frequently asked questions</p>
+          <h2 id="faq-title">Your questions, our answers</h2>
+        </div>
+
+        <div class="faq-tabs" role="tablist" aria-label="Type of questions">
+          <button type="button" role="tab" id="tab-merchant" aria-controls="panel-merchant" aria-selected="true" class="faq-tab">Merchant questions</button>
+          <button type="button" role="tab" id="tab-tech" aria-controls="panel-tech" aria-selected="false" tabindex="-1" class="faq-tab">Technical questions</button>
+        </div>
+
+        <div role="tabpanel" id="panel-merchant" aria-labelledby="tab-merchant" class="faq-panel">
+          <details class="faq-item">
+            <summary>Which hardware is compatible?</summary>
+            <p>A Windows computer less than 5 years old is enough. A client shop also runs on iMacs more than 10 years old. Receipt printer: Epson TM-T20III, USB connection. Label printer: Zebra ZP450, for price labels with durable print quality. A barcode scanner completes the setup.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What support is provided for getting started?</summary>
+            <p>The POS is installed and working within 48 hours. Getting started takes a 2-hour training session: the software is intuitive and requires no computer skills.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Where is my data hosted?</summary>
+            <p>Your data is hosted by a professional hosting provider, with a simple, low-cost annual plan. The provider makes a daily backup of your data.</p>
+          </details>
+        </div>
+
+        <div role="tabpanel" id="panel-tech" aria-labelledby="tab-tech" class="faq-panel" hidden>
+          <details class="faq-item">
+            <summary>How are access rights secured?</summary>
+            <p>Each terminal is paired with a cryptographic key generated in the browser. Roles limit the pages each user can open, and sessions expire after a period of inactivity.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How is stock consistency guaranteed?</summary>
+            <p>Sales are transactional, with row locking. Remote updates are spaced out so as not to overload the partner service.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can it integrate with other systems?</summary>
+            <p>Yes. The POS connects to PrestaShop (versions 1.6 to 9.0), WooCommerce (all versions) and OpenCart (all versions). For each online shop, installing a version takes less than 2 hours and connecting it to the POS less than 1 hour. Other integrations: on request, depending on how accessible the existing database is (best-effort basis).</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Contact & demo -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <p class="eyebrow">Request a demonstration</p>
+          <h2 id="contact-title">Let's look at your till together</h2>
+          <p>A demonstration on your products and your till habits: under 60 minutes. Reply within 12 hours.</p>
+          <p class="legal-note">The demonstration is completely free.</p>
+          <p><a class="btn btn-ghost" href="mailto:daniel.landau@outlook.com">Write directly by email</a></p>
+        </div>
+
+        <form class="contact-form" action="https://api.web3forms.com/submit" method="POST" id="contact-form">
+          <input type="hidden" name="access_key" value="36919e45-5c33-4045-ad93-588fde1efe14">
+          <input type="hidden" name="subject" value="Demo request: Store And Link">
+          <input type="hidden" name="redirect" value="">
+          <p class="hp" hidden><label>Leave empty: <input type="text" name="botcheck" tabindex="-1" autocomplete="off"></label></p>
+
+          <div class="field">
+            <label for="f-name">Full name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="f-company">Shop or company</label>
+            <input id="f-company" name="company" type="text" autocomplete="organization">
+          </div>
+          <div class="field">
+            <label for="f-email">Work email</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="f-message">Your need</label>
+            <textarea id="f-message" name="message" rows="4" placeholder="Number of tills, online shop, loyalty..."></textarea>
+          </div>
+          <label class="consent">
+            <input type="checkbox" name="consent" required>
+            <span>I agree to be contacted about this request.</span>
+          </label>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Send my request</button>
+            <a class="btn btn-ghost" id="mailto-link" href="mailto:daniel.landau@outlook.com?subject=Demo%20request%20Store%20And%20Link">Or write by email</a>
+          </div>
+          <p class="form-note" id="form-note" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Viewer (native dialog) -->
+  <dialog class="zoom-dialog" id="zoom-dialog" aria-labelledby="zoom-caption">
+    <form method="dialog" class="zoom-close-wrap">
+      <button type="submit" class="btn btn-ghost btn-small">Close</button>
+    </form>
+    <figure>
+      <img id="zoom-img" src="" alt="" width="1440" height="900">
+      <figcaption id="zoom-caption"></figcaption>
+    </figure>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>© 2026 Store And Link. All rights reserved.</p>
+      <p>Proprietary, private source code.</p>
+      <p><a href="https://github.com/Daniel-Landau" rel="noopener">GitHub profile</a> · <a href="mailto:daniel.landau@outlook.com">Contact</a></p>
+    </div>
+  </footer>
+</body>
+</html>

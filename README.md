@@ -2,6 +2,7 @@
 
 > **🌐 Présentation interactive :** [https://Daniel-Landau.github.io/store-and-link-showcase](https://Daniel-Landau.github.io/store-and-link-showcase)
 > Basculez entre la vue **Commerçant** (bénéfices et usages) et la vue **Technique** (architecture et ingénierie).
+> English version: [README.en.md](README.en.md)
 
 ---
 

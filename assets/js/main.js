@@ -104,7 +104,7 @@
         /* Si la capture n'existe pas encore, on ouvre quand même la légende. */
         zoomImg.onerror = function () {
           zoomImg.removeAttribute('src');
-          zoomImg.alt = 'Capture à ajouter : ' + src;
+          zoomImg.alt = (isEn() ? 'Screenshot to add: ' : 'Capture à ajouter : ') + src;
         };
         zoomImg.alt = caption;
         zoomImg.src = src;
@@ -128,6 +128,11 @@
     });
   }
 
+  /* ---------- Langue de la page (fr par défaut, en pour la version anglaise) ---------- */
+  function isEn() {
+    return document.documentElement.lang === 'en';
+  }
+
   /* ---------- Formulaire : mailto pré-rempli ---------- */
   var form = document.getElementById('contact-form');
   var mailtoLink = document.getElementById('mailto-link');
@@ -135,11 +140,12 @@
 
   function buildMailto(data) {
     var to = 'daniel.landau@outlook.com';
-    var subject = 'Demande de démo Store And Link';
+    var labels = isEn() ? ['Name: ', 'Company: ', 'Email: '] : ['Nom : ', 'Commerce : ', 'Email : '];
+    var subject = isEn() ? 'Demo request: Store And Link' : 'Demande de démo Store And Link';
     var body = [
-      'Nom : ' + (data.name || ''),
-      'Commerce : ' + (data.company || ''),
-      'Email : ' + (data.email || ''),
+      labels[0] + (data.name || ''),
+      labels[1] + (data.company || ''),
+      labels[2] + (data.email || ''),
       '',
       data.message || ''
     ].join('\n');
@@ -158,13 +164,13 @@
       };
       mailtoLink.href = buildMailto(data);
       if (formNote) {
-        formNote.textContent = 'Votre messagerie s\'ouvre avec le message pré-rempli.';
+        formNote.textContent = isEn() ? 'Your email app opens with the message pre-filled.' : 'Votre messagerie s\'ouvre avec le message pré-rempli.';
       }
     });
 
     form.addEventListener('submit', function () {
       if (formNote) {
-        formNote.textContent = 'Envoi en cours…';
+        formNote.textContent = isEn() ? 'Sending…' : 'Envoi en cours…';
       }
     });
   }
