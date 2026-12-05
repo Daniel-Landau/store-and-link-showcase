@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="fr" data-view="merchant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Store And Link : système de caisse</title>
+  <meta name="description" content="Store And Link : caisse rapide, stocks fiables et clôtures maîtrisées pour le commerce moderne. Présentation commerçant et technique.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+
+  <!-- 1. Barre de navigation fixe -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navigation principale">
+      <a class="brand" href="#top" aria-label="Store And Link, retour en haut de page">
+        <span class="brand-mark" aria-hidden="true">S</span>
+        <span>Store And Link</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span class="sr-only">Menu</span>
+        <span aria-hidden="true">&#9776;</span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#fonctionnalites">Fonctionnalités</a></li>
+        <li><a href="#demonstration">Démonstration</a></li>
+        <li><a href="#architecture">Architecture</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li class="nav-only-mobile"><a href="#contact">Demander une démo</a></li>
+      </ul>
+      <a class="btn btn-primary btn-small" href="#contact">Demander une démo</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- 2. Hero -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Caisse · Stocks · Fidélité</p>
+          <h1 id="hero-title">Rapide au comptoir. Fiable sur les stocks. Conçu pour le commerce moderne.</h1>
+          <p class="lead">Store And Link enregistre vos ventes en quelques secondes, garde vos stocks à jour entre le magasin et la boutique en ligne, et simplifie chaque clôture de caisse.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#contact">Planifier une démonstration</a>
+            <a class="btn btn-ghost" href="#architecture">Explorer l'architecture technique</a>
+          </div>
+        </div>
+        <figure class="hero-visual" aria-label="Emplacement de la capture principale de Store And Link">
+          <div class="mockup mockup-hero" aria-hidden="true">
+            <div class="mockup-bar"><span></span><span></span><span></span></div>
+            <div class="mockup-body">
+              <div class="mockup-list">
+                <div class="mockup-row"></div><div class="mockup-row"></div><div class="mockup-row"></div>
+              </div>
+              <div class="mockup-total"><span>Total</span><strong>--,-- €</strong></div>
+            </div>
+          </div>
+          <button type="button" class="hero-zoom" data-zoom="assets/img/hero-capture.jpg" data-caption="Écran de vente : recherche, panier et paiement." aria-label="Agrandir la capture de l'écran de vente">
+            <img class="hero-img" src="assets/img/hero-capture.jpg" alt="" width="1440" height="628" fetchpriority="high" onerror="this.parentElement.remove()">
+          </button>
+          <figcaption class="sr-only">Zone réservée à la capture de l'écran de vente.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Sélecteur de vue commune -->
+    <section class="view-switch-section" aria-labelledby="view-title">
+      <div class="container view-switch-wrap">
+        <h2 class="sr-only" id="view-title">Choisissez votre point de vue</h2>
+        <div class="segmented" role="group" aria-label="Choix du point de vue">
+          <button type="button" class="segmented-btn" data-view-target="merchant" aria-pressed="true">Vue Commerçant<span class="segmented-sub">Bénéfices &amp; usages</span></button>
+          <button type="button" class="segmented-btn" data-view-target="tech" aria-pressed="false">Vue Technique<span class="segmented-sub">Architecture &amp; ingénierie</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Bénéfices métier -->
+    <section class="section" id="fonctionnalites" aria-labelledby="benefits-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Pour les commerçants</p>
+          <h2 id="benefits-title">Un outil qui vous fait gagner du temps, sans erreur de stock</h2>
+          <p>Chaque module répond à un problème du quotidien au comptoir ou en fin de journée.</p>
+        </div>
+        <div class="benefit-grid">
+          <article class="benefit card-merchant">
+            <span class="benefit-index" aria-hidden="true">01</span>
+            <h3>Encaissement fluide</h3>
+            <p>Scannez, ajoutez, encaissez. La recherche répond instantanément, même sur un catalogue important.</p>
+            <p class="benefit-tech tech-only">Les articles les plus récents sont préchargés pour une recherche immédiate au comptoir.</p>
+          </article>
+          <article class="benefit card-merchant">
+            <span class="benefit-index" aria-hidden="true">02</span>
+            <h3>Zéro erreur de stock</h3>
+            <p>Chaque vente, retour et mouvement met à jour les quantités. Les alertes de seuil préviennent avant la rupture.</p>
+            <p class="benefit-tech tech-only">Mises à jour transactionnelles avec verrouillage pour éviter les écritures concurrentes.</p>
+          </article>
+          <article class="benefit card-merchant">
+            <span class="benefit-index" aria-hidden="true">03</span>
+            <h3>Magasin et boutique en ligne alignés</h3>
+            <p>Les stocks suivent les ventes en magasin et restent cohérents avec votre site web.</p>
+            <p class="benefit-tech tech-only">Synchronisation via API avec la boutique en ligne.</p>
+          </article>
+          <article class="benefit card-merchant">
+            <span class="benefit-index" aria-hidden="true">04</span>
+            <h3>Clôture de caisse sereine</h3>
+            <p>Fond de caisse, mouvements, rapport Z journalier et exports comptables en quelques clics.</p>
+            <p class="benefit-tech tech-only">Journal des opérations tracé, pour une réconciliation sans zone d'ombre.</p>
+          </article>
+          <article class="benefit card-merchant">
+            <span class="benefit-index" aria-hidden="true">05</span>
+            <h3>Fidélité intégrée</h3>
+            <p>Carte client, points automatiques et récompenses. Reconnaissez vos clientes au scan de leur carte.</p>
+            <p class="benefit-tech tech-only">Ledger immuable des points, règles configurables sans modification du code.</p>
+          </article>
+          <article class="benefit card-merchant">
+            <span class="benefit-index" aria-hidden="true">06</span>
+            <h3>Services du quotidien</h3>
+            <p>Cartes cadeaux, réservations, retouches et articles libres, gérés depuis la même caisse.</p>
+            <p class="benefit-tech tech-only">Modules isolés par boutique, partageables quand le besoin le demande.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Galerie interactive -->
+    <section class="section section-alt" id="demonstration" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Démonstration</p>
+          <h2 id="gallery-title">Les écrans clés de Store And Link</h2>
+          <p>Cliquez sur une vignette pour l'agrandir. Captures d'une instance de démonstration, avec des données fictives.</p>
+        </div>
+        <ul class="gallery" role="list">
+          <li>
+            <button type="button" class="shot" data-zoom="assets/img/01-ecran-caisse.png" data-caption="Recherche, panier et paiement en caisse.">
+              <span class="shot-title">Écran de vente</span>
+              <span class="shot-desc">Recherche, panier et paiement en caisse.</span>
+              <span class="mockup mockup-shot" aria-hidden="true"><span class="mockup-bar"><span></span><span></span><span></span></span><span class="mockup-lines"><i></i><i></i><i></i><i></i></span><img src="assets/img/01-ecran-caisse.png" alt="" width="1440" height="900" loading="lazy" onerror="this.remove()"></span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="shot" data-zoom="assets/img/02-catalogue-stocks.png" data-caption="Liste des produits avec quantités et montants, par boutique.">
+              <span class="shot-title">Catalogue &amp; stocks</span>
+              <span class="shot-desc">Liste des produits avec quantités et montants, par boutique.</span>
+              <span class="mockup mockup-shot" aria-hidden="true"><span class="mockup-bar"><span></span><span></span><span></span></span><span class="mockup-lines"><i></i><i></i><i></i><i></i></span><img src="assets/img/02-catalogue-stocks.png" alt="" width="1440" height="900" loading="lazy" onerror="this.remove()"></span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="shot" data-zoom="assets/img/03-synchro-web.png" data-caption="Réglages du webservice qui relie la caisse à la boutique en ligne.">
+              <span class="shot-title">Synchronisation web</span>
+              <span class="shot-desc">Réglages du webservice qui relie la caisse à la boutique en ligne.</span>
+              <span class="mockup mockup-shot" aria-hidden="true"><span class="mockup-bar"><span></span><span></span><span></span></span><span class="mockup-lines"><i></i><i></i><i></i><i></i></span><img src="assets/img/03-synchro-web.png" alt="" width="1440" height="900" loading="lazy" onerror="this.remove()"></span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="shot" data-zoom="assets/img/04-cloture-rapports.png" data-caption="Rapport Z de fin de journée : chiffre d'affaires et ventilation par moyen de paiement.">
+              <span class="shot-title">Clôture &amp; rapports</span>
+              <span class="shot-desc">Rapport Z de fin de journée : chiffre d'affaires et ventilation par moyen de paiement.</span>
+              <span class="mockup mockup-shot" aria-hidden="true"><span class="mockup-bar"><span></span><span></span><span></span></span><span class="mockup-lines"><i></i><i></i><i></i><i></i></span><img src="assets/img/04-cloture-rapports.png" alt="" width="1440" height="900" loading="lazy" onerror="this.remove()"></span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="shot" data-zoom="assets/img/05-impression-tickets-etiquettes.png" data-caption="Ticket de caisse généré à la validation de la vente.">
+              <span class="shot-title">Tickets &amp; étiquettes</span>
+              <span class="shot-desc">Ticket de caisse généré à la validation de la vente.</span>
+              <span class="mockup mockup-shot" aria-hidden="true"><span class="mockup-bar"><span></span><span></span><span></span></span><span class="mockup-lines"><i></i><i></i><i></i><i></i></span><img src="assets/img/05-impression-tickets-etiquettes.png" alt="" width="1440" height="900" loading="lazy" onerror="this.remove()"></span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="shot" data-zoom="assets/img/06-fidelite.png" data-caption="Paramètres du programme fidélité : activation par boutique et règles de calcul des points.">
+              <span class="shot-title">Fidélité : paramètres</span>
+              <span class="shot-desc">Paramètres du programme fidélité : activation par boutique et règles de calcul des points.</span>
+              <span class="mockup mockup-shot" aria-hidden="true"><span class="mockup-bar"><span></span><span></span><span></span></span><span class="mockup-lines"><i></i><i></i><i></i><i></i></span><img src="assets/img/06-fidelite.png" alt="" width="1440" height="900" loading="lazy" onerror="this.remove()"></span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 5. Architecture & ingénierie -->
+    <section class="section tech-block" id="architecture" aria-labelledby="arch-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Pour les recruteurs et profils techniques</p>
+          <h2 id="arch-title">Architecture &amp; ingénierie</h2>
+          <p>Un système critique : chaque vente doit être enregistrée correctement, du comptoir jusqu'à la boutique en ligne.</p>
+        </div>
+
+        <div class="badges" aria-label="Stack technique">
+          <span class="badge">PHP 8.1+</span>
+          <span class="badge">PDO / MySQL</span>
+          <span class="badge">JavaScript vanilla</span>
+          <span class="badge">HTML5 / CSS3</span>
+          <span class="badge">WebCrypto</span>
+          <span class="badge">API REST</span>
+          <span class="badge">PrestaShop · WooCommerce · OpenCart</span>
+          <span class="badge">Transactions SQL</span>
+          <span class="badge">Impression thermique</span>
+        </div>
+
+        <figure class="diagram-wrap">
+          <svg class="diagram" viewBox="0 0 760 360" role="img" aria-labelledby="diagram-title diagram-desc">
+            <title id="diagram-title">Flux d'architecture de Store And Link</title>
+            <desc id="diagram-desc">Le terminal de caisse échange avec le serveur applicatif, qui s'appuie sur une base de données. Le serveur pilote l'impression, synchronise la boutique en ligne et communique avec le terminal de paiement carte. Le lecteur code-barres alimente le terminal.</desc>
+            <defs>
+              <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M 0 0 L 10 5 L 0 10 z" class="arrow-head"/>
+              </marker>
+            </defs>
+            <!-- Magasin -->
+            <rect x="20" y="20" width="200" height="320" rx="16" class="zone"/>
+            <text x="40" y="50" class="zone-label">Magasin</text>
+            <rect x="40" y="75" width="160" height="60" rx="10" class="node node-device"/>
+            <text x="120" y="102" class="node-text" text-anchor="middle">Lecteur code-barres</text>
+            <rect x="40" y="165" width="160" height="60" rx="10" class="node node-core"/>
+            <text x="120" y="192" class="node-text on-dark" text-anchor="middle">Terminal de caisse</text>
+            <text x="120" y="210" class="node-sub on-dark" text-anchor="middle">navigateur</text>
+            <rect x="40" y="255" width="160" height="60" rx="10" class="node node-device"/>
+            <text x="120" y="282" class="node-text" text-anchor="middle">Imprimante &amp; carte</text>
+            <text x="120" y="300" class="node-sub" text-anchor="middle">ticket, étiquettes, TPE</text>
+
+            <!-- Serveur -->
+            <rect x="290" y="20" width="200" height="320" rx="16" class="zone"/>
+            <text x="310" y="50" class="zone-label">Serveur applicatif</text>
+            <rect x="310" y="130" width="160" height="70" rx="10" class="node node-core"/>
+            <text x="390" y="158" class="node-text on-dark" text-anchor="middle">Logique métier</text>
+            <text x="390" y="178" class="node-sub on-dark" text-anchor="middle">vente, stock, fidélité</text>
+            <rect x="310" y="240" width="160" height="60" rx="10" class="node node-data"/>
+            <text x="390" y="270" class="node-text" text-anchor="middle">Base de données</text>
+            <text x="390" y="288" class="node-sub" text-anchor="middle">transactions</text>
+
+            <!-- Externe -->
+            <rect x="540" y="20" width="200" height="320" rx="16" class="zone zone-ext"/>
+            <text x="560" y="50" class="zone-label">Services externes</text>
+            <rect x="560" y="130" width="160" height="70" rx="10" class="node node-ext"/>
+            <text x="640" y="158" class="node-text" text-anchor="middle">Boutique en ligne</text>
+            <text x="640" y="178" class="node-sub" text-anchor="middle">synchronisation stock</text>
+            <rect x="560" y="240" width="160" height="60" rx="10" class="node node-ext"/>
+            <text x="640" y="270" class="node-text" text-anchor="middle">Paiement carte</text>
+            <text x="640" y="288" class="node-sub" text-anchor="middle">service distant</text>
+
+            <!-- Flux -->
+            <line x1="120" y1="135" x2="120" y2="165" class="link" marker-end="url(#arrow)"/>
+            <line x1="200" y1="195" x2="310" y2="165" class="link" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+            <line x1="390" y1="200" x2="390" y2="240" class="link" marker-end="url(#arrow)"/>
+            <line x1="120" y1="225" x2="120" y2="255" class="link" marker-end="url(#arrow)"/>
+            <line x1="470" y1="165" x2="560" y2="165" class="link" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+            <line x1="470" y1="270" x2="560" y2="270" class="link link-dashed" marker-end="url(#arrow)"/>
+          </svg>
+          <figcaption>Vue conceptuelle des flux. Aucune table, route ou adresse interne n'est représentée.</figcaption>
+        </figure>
+
+        <div class="challenges">
+          <article class="challenge card-tech">
+            <h3>Cohérence transactionnelle des stocks</h3>
+            <p>Chaque vente est une transaction unique. Les lignes concernées sont verrouillées pour éviter que deux caisses ne vendent le même dernier article.</p>
+          </article>
+          <article class="challenge card-tech">
+            <h3>Communication matérielle directe</h3>
+            <p>Lecteurs à clavier émulé, scan avec correction de disposition clavier AZERTY, impression de tickets 80 mm et d'étiquettes depuis le navigateur.</p>
+          </article>
+          <article class="challenge card-tech">
+            <h3>Performance de recherche sur catalogue</h3>
+            <p>Les articles les plus récemment créés sont préchargés pour une réponse immédiate. Une recherche sur l'ensemble des articles prend le relais pour le reste.</p>
+          </article>
+          <article class="challenge card-tech">
+            <h3>Traçabilité des opérations</h3>
+            <p>Connexions, ventes, mouvements de caisse et corrections sont journalisés. Le ledger de fidélité est en ajout seul : aucune ligne n'est modifiée.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. FAQ hybride -->
+    <section class="section section-alt" id="faq" aria-labelledby="faq-title">
+      <div class="container faq-wrap">
+        <div class="section-head">
+          <p class="eyebrow">Questions fréquentes</p>
+          <h2 id="faq-title">Vos questions, nos réponses</h2>
+        </div>
+
+        <div class="faq-tabs" role="tablist" aria-label="Type de questions">
+          <button type="button" role="tab" id="tab-merchant" aria-controls="panel-merchant" aria-selected="true" class="faq-tab">Questions commerçants</button>
+          <button type="button" role="tab" id="tab-tech" aria-controls="panel-tech" aria-selected="false" tabindex="-1" class="faq-tab">Questions techniques</button>
+        </div>
+
+        <div role="tabpanel" id="panel-merchant" aria-labelledby="tab-merchant" class="faq-panel">
+          <details class="faq-item">
+            <summary>Quel matériel est compatible ?</summary>
+            <p>Un ordinateur Windows de moins de 5 ans suffit. Une boutique cliente fonctionne aussi sur des iMac de plus de 10 ans. Imprimante de tickets : Epson TM-T20III, connexion USB. Imprimante d'étiquettes : Zebra ZP450, pour des étiquettes de prix à la qualité d'impression durable. Un lecteur code-barres complète l'équipement.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Quel accompagnement pour la prise en main ?</summary>
+            <p>Le POS est installé et fonctionnel sous 48 heures. La prise en main se fait lors d'une formation de 2 heures : le logiciel est intuitif et ne demande aucune connaissance en informatique.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Où sont hébergées mes données ?</summary>
+            <p>Vos données sont hébergées chez un hébergeur professionnel, avec une offre simple et peu coûteuse à l'année. L'hébergeur réalise une sauvegarde quotidienne de vos données.</p>
+          </details>
+        </div>
+
+        <div role="tabpanel" id="panel-tech" aria-labelledby="tab-tech" class="faq-panel" hidden>
+          <details class="faq-item">
+            <summary>Comment les accès sont-ils sécurisés ?</summary>
+            <p>Chaque terminal est appairé par une clé cryptographique générée dans le navigateur. Les rôles limitent les pages accessibles, et les sessions expirent après une période d'inactivité.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Comment la cohérence des stocks est-elle garantie ?</summary>
+            <p>Les ventes sont transactionnelles, avec verrouillage des lignes. Les mises à jour distantes sont espacées pour ne pas saturer le service partenaire.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Peut-on s'intégrer à d'autres systèmes ?</summary>
+            <p>Oui. Le POS se connecte à PrestaShop (de la version 1.6 à la 9.0), WooCommerce (toutes versions) et OpenCart (toutes versions). Pour chaque boutique en ligne, l'installation d'une version prend moins de 2 heures et le raccordement au POS moins d'1 heure. Autres intégrations : sur demande, selon l'accessibilité de la base de données en place (formule au mieux).</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Contact & démo -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <p class="eyebrow">Demande de démonstration</p>
+          <h2 id="contact-title">Voyons ensemble votre encaissement</h2>
+          <p>Une démonstration sur vos produits et vos habitudes de caisse : moins de 60 minutes. Réponse sous 12 heures.</p>
+          <p class="legal-note">La démonstration est totalement gratuite.</p>
+          <p><a class="btn btn-ghost" href="mailto:daniel.landau@outlook.com">Écrire directement par email</a></p>
+        </div>
+
+        <form class="contact-form" action="https://api.web3forms.com/submit" method="POST" id="contact-form">
+          <input type="hidden" name="access_key" value="36919e45-5c33-4045-ad93-588fde1efe14">
+          <input type="hidden" name="subject" value="Demande de démo Store And Link">
+          <input type="hidden" name="redirect" value="">
+          <p class="hp" hidden><label>Ne pas remplir : <input type="text" name="botcheck" tabindex="-1" autocomplete="off"></label></p>
+
+          <div class="field">
+            <label for="f-name">Nom et prénom</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="f-company">Commerce ou entreprise</label>
+            <input id="f-company" name="company" type="text" autocomplete="organization">
+          </div>
+          <div class="field">
+            <label for="f-email">Email professionnel</label>
+            <input id="f-email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="f-message">Votre besoin</label>
+            <textarea id="f-message" name="message" rows="4" placeholder="Nombre de caisses, boutique en ligne, fidélité..."></textarea>
+          </div>
+          <label class="consent">
+            <input type="checkbox" name="consent" required>
+            <span>J'accepte d'être recontacté au sujet de cette demande.</span>
+          </label>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Envoyer ma demande</button>
+            <a class="btn btn-ghost" id="mailto-link" href="mailto:daniel.landau@outlook.com?subject=Demande%20de%20d%C3%A9mo%20Store%20And%20Link">Ou écrire par email</a>
+          </div>
+          <p class="form-note" id="form-note" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Visionneuse (dialog natif) -->
+  <dialog class="zoom-dialog" id="zoom-dialog" aria-labelledby="zoom-caption">
+    <form method="dialog" class="zoom-close-wrap">
+      <button type="submit" class="btn btn-ghost btn-small">Fermer</button>
+    </form>
+    <figure>
+      <img id="zoom-img" src="" alt="" width="1440" height="900">
+      <figcaption id="zoom-caption"></figcaption>
+    </figure>
+  </dialog>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <p>© 2026 Store And Link. Tous droits réservés.</p>
+      <p>Code source propriétaire et privé.</p>
+      <p><a href="https://github.com/Daniel-Landau" rel="noopener">Profil GitHub</a> · <a href="mailto:daniel.landau@outlook.com">Contact</a></p>
+    </div>
+  </footer>
+</body>
+</html>
